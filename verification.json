@@ -1,5 +1,5 @@
 {
-  "date": "2026-10-19",
+  "date": "2026-12-13",
   "reports": [
     "PASS: plugin registration, both stylesheet paths, missing theme fallback, stored focus, compact sidebar and full disposal.",
     "PASS: startup timeout, keyboard/pointer skip, repeated replay, reduced motion, animation preference, disabled storage, timer and listener disposal.",

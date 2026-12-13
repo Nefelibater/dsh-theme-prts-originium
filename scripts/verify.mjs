@@ -79,6 +79,9 @@ reports.push('PASS: three-image gallery, previous/next wrap, arrow keys, invalid
 assert.equal(meta.dsh.bundle.patch,'./cordis.patch.yml');
 assert.ok(read('cordis.patch.yml').includes(meta.name));
 assert.equal(meta.dsh.client.immediately,true);
+assert.equal(meta.engines.dsh,meta.peerDependencies['@deepseek-ai/dsh']);
+assert.ok(meta.engines.dsh.split(' || ').includes('0.3.0-rc.1'));
+assert.ok(!source.includes('__PRTS_VERSION__'));
 assert.match(read('index.js'),/export function apply\(\) \{\}/);
 assert.ok(!source.includes('__TOKENS__')&&!source.includes('__CSS__')&&!source.includes('__ORIGINIUM__'));
 assert.ok(!source.includes('setTheme('));
@@ -180,6 +183,6 @@ reports.push('PASS: WebGL-unavailable fallback preserves artwork and releases vi
   dispose();assert.equal(scheduled.size,0);assert.equal(canvasEvents.size,0);assert.equal(buttonEvents.size,0);assert.equal(documentEvents.size,0);assert.equal(mediaChange,null);
 }
 reports.push('PASS: six-second pulse, 20 fps cap, pause/resume, hidden tab/offscreen/covered specimen suspension, reduced motion and full animation disposal.');
-const result={date:'2026-10-19',reports,contrast:contrastReport,model:{shards:mesh.shardCount,crystalTriangles:mesh.triangleCount,triangles:mesh.triangleCount+sigil.frame.triangleCount+sigil.halo.triangleCount},scope:'Contract, geometry, export and palette checks. Offline visual fixture is separate from live Harness verification.'};
+const result={date:new Date().toISOString().slice(0,10),reports,contrast:contrastReport,model:{shards:mesh.shardCount,crystalTriangles:mesh.triangleCount,triangles:mesh.triangleCount+sigil.frame.triangleCount+sigil.halo.triangleCount},scope:'Contract, geometry, export and palette checks. Offline visual fixture is separate from live Harness verification.'};
 fs.writeFileSync(path.join(root,'verification.json'),JSON.stringify(result,null,2)+'\n');
 console.log(reports.join('\n'));

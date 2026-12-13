@@ -1,6 +1,6 @@
 # PRTS · 源石协议 (Originium Protocol)
 
-DeepSeek Harness 专属战术工业风主题插件：**`dsh-theme-prts-originium`**（v1.4.2）。
+DeepSeek Harness 专属战术工业风主题插件：**`dsh-theme-prts-originium`**（v1.4.3）。
 
 ## 效果预览
 

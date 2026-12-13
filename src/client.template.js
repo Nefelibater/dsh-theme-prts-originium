@@ -158,7 +158,7 @@ window.__ModuleLoader__.load({
       return () => {stop();bootController = null;};
     }
     function Shell() {
-      return h('div',{className:'po-shell','aria-hidden':true,'data-po-build':'1.4.2'},
+      return h('div',{className:'po-shell','aria-hidden':true,'data-po-build':'__PRTS_VERSION__'},
         h('span',{className:'po-shell__tick po-shell__tick--tl'}),h('span',{className:'po-shell__tick po-shell__tick--br'}));
     }
     function mountStyles() {
@@ -168,7 +168,7 @@ window.__ModuleLoader__.load({
       }
       if (typeof document === 'undefined') return () => {};
       const tag = document.createElement('style');
-      tag.setAttribute('data-prts-originium-style','1.4.2'); tag.textContent = CSS; document.head.appendChild(tag);
+      tag.setAttribute('data-prts-originium-style','__PRTS_VERSION__'); tag.textContent = CSS; document.head.appendChild(tag);
       return () => tag.remove();
     }
     function apply(ctx) {
@@ -178,7 +178,7 @@ window.__ModuleLoader__.load({
         const body = document.body;
         const previous = body.getAttribute(BODY_ATTR);
         const previousFocus = body.hasAttribute(FOCUS_ATTR);
-        body.setAttribute(BODY_ATTR,'1.4.2');body.toggleAttribute(FOCUS_ATTR,getFocus());
+        body.setAttribute(BODY_ATTR,'__PRTS_VERSION__');body.toggleAttribute(FOCUS_ATTR,getFocus());
         return () => {
           if (previous === null) body.removeAttribute(BODY_ATTR); else body.setAttribute(BODY_ATTR,previous);
           body.toggleAttribute(FOCUS_ATTR,previousFocus);
